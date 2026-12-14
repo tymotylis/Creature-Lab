@@ -1,0 +1,23 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ab9d3c26182ecd14ea60f0eef0c8f4b3, type: 3}
+  m_Name: Chonker
+  m_EditorClassIdentifier: 
+  Agent: {fileID: 4900000, guid: 5a23321bf46ca2e4cb8cde99f83bd036, type: 3}
+  WalkingBest: {fileID: 4900000, guid: 672f9c9bcae8eaa4ba128918df248218, type: 3}
+  WalkingFactory: {fileID: 4900000, guid: f8638e5b70cc9af48b533d871ba146d0, type: 3}
+  WalkingPopCompressed: {fileID: 4900000, guid: b2cedd32d1c203f44b2756b469c61faf, type: 3}
+  WalkingStats: {fileID: 4900000, guid: 75a29ec4286343b4abd5e9bed9c5e394, type: 3}
+  JumpingBest: {fileID: 4900000, guid: c96db04a2760e96409a80c71b1ca04a8, type: 3}
+  JumpingFactory: {fileID: 4900000, guid: 800cc6d8070622b46a052438d89b1a50, type: 3}
+  JumpingPopCompressed: {fileID: 4900000, guid: f701614ede3bb304c9e362aaeb774443, type: 3}
+  JumpingStats: {fileID: 4900000, guid: e19139f38c559f04db37bc41a3549f50, type: 3}

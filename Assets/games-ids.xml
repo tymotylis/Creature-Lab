@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--Google Play game services IDs. Save this file as res/values/games-ids.xml in your project.-->
+<resources>
+  <!--app_id-->
+  <string name="app_id" translatable="false">430346040233</string>
+  <!--package_name-->
+  <string name="package_name" translatable="false">com.unity3d.player</string>
+  <!--achievement Prodigy-->
+  <string name="achievement_prodigy" translatable="false">CgkIqef9lMMMEAIQAw</string>
+  <!--achievement Plagiarise!-->
+  <string name="achievement_plagiarise" translatable="false">CgkIqef9lMMMEAIQFw</string>
+  <!--achievement Grant Money-->
+  <string name="achievement_grant_money" translatable="false">CgkIqef9lMMMEAIQGA</string>
+  <!--achievement Progress - Researcher-->
+  <string name="achievement_progress__researcher" translatable="false">CgkIqef9lMMMEAIQBA</string>
+  <!--achievement Progress - Associate-->
+  <string name="achievement_progress__associate" translatable="false">CgkIqef9lMMMEAIQBQ</string>
+  <!--achievement Progress - Bachelor-->
+  <string name="achievement_progress__bachelor" translatable="false">CgkIqef9lMMMEAIQBg</string>
+  <!--achievement Progress - Master-->
+  <string name="achievement_progress__master" translatable="false">CgkIqef9lMMMEAIQBw</string>
+  <!--achievement Progress - Doctor-->
+  <string name="achievement_progress__doctor" translatable="false">CgkIqef9lMMMEAIQCA</string>
+  <!--achievement Progress - Professor-->
+  <string name="achievement_progress__professor" translatable="false">CgkIqef9lMMMEAIQCQ</string>
+  <!--achievement Progress - Retiree-->
+  <string name="achievement_progress__retiree" translatable="false">CgkIqef9lMMMEAIQCg</string>
+  <!--achievement Speed - Human-->
+  <string name="achievement_speed__human" translatable="false">CgkIqef9lMMMEAIQCw</string>
+  <!--achievement Speed - Grizzly bear-->
+  <string name="achievement_speed__grizzly_bear" translatable="false">CgkIqef9lMMMEAIQDA</string>
+  <!--achievement Speed - Tiger-->
+  <string name="achievement_speed__tiger" translatable="false">CgkIqef9lMMMEAIQDQ</string>
+  <!--achievement Speed - Greyhound-->
+  <string name="achievement_speed__greyhound" translatable="false">CgkIqef9lMMMEAIQDg</string>
+  <!--achievement Speed - Hare-->
+  <string name="achievement_speed__hare" translatable="false">CgkIqef9lMMMEAIQDw</string>
+  <!--achievement Speed - Cheetah-->
+  <string name="achievement_speed__cheetah" translatable="false">CgkIqef9lMMMEAIQEA</string>
+  <!--achievement Jump Height - Flea-->
+  <string name="achievement_jump_height__flea" translatable="false">CgkIqef9lMMMEAIQEQ</string>
+  <!--achievement Jump Height - Froghopper-->
+  <string name="achievement_jump_height__froghopper" translatable="false">CgkIqef9lMMMEAIQEg</string>
+  <!--achievement Jump Height - Rabbit-->
+  <string name="achievement_jump_height__rabbit" translatable="false">CgkIqef9lMMMEAIQEw</string>
+  <!--achievement Jump Height - Horse-->
+  <string name="achievement_jump_height__horse" translatable="false">CgkIqef9lMMMEAIQFA</string>
+  <!--achievement Jump Height - Mountain Goat-->
+  <string name="achievement_jump_height__mountain_goat" translatable="false">CgkIqef9lMMMEAIQFQ</string>
+  <!--achievement Jump Height - Cougar-->
+  <string name="achievement_jump_height__cougar" translatable="false">CgkIqef9lMMMEAIQFg</string>
+  <!--leaderboard Walking Speed-->
+  <string name="leaderboard_walking_speed" translatable="false">CgkIqef9lMMMEAIQAQ</string>
+  <!--leaderboard Jump Height-->
+  <string name="leaderboard_jump_height" translatable="false">CgkIqef9lMMMEAIQAg</string>
+</resources>

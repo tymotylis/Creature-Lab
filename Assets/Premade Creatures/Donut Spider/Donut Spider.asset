@@ -1,0 +1,23 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ab9d3c26182ecd14ea60f0eef0c8f4b3, type: 3}
+  m_Name: Donut Spider
+  m_EditorClassIdentifier: 
+  Agent: {fileID: 4900000, guid: a16c81956f242c34a93ae3c52892bd7d, type: 3}
+  WalkingBest: {fileID: 4900000, guid: 80fd7931dc09fb346916e560b232eee1, type: 3}
+  WalkingFactory: {fileID: 4900000, guid: 782f2a7009ff4ea4684571af52d2695b, type: 3}
+  WalkingPopCompressed: {fileID: 4900000, guid: 0970ff5482be28644b5db8552552b3fe, type: 3}
+  WalkingStats: {fileID: 4900000, guid: 797e930c6ce005445886eb89dd2b51d3, type: 3}
+  JumpingBest: {fileID: 4900000, guid: 777aa191232696246bcab7ae564ff241, type: 3}
+  JumpingFactory: {fileID: 4900000, guid: f5cf52b1c2de0db4892688a95ef41ea6, type: 3}
+  JumpingPopCompressed: {fileID: 4900000, guid: f1b831638c8a71544b57607acf180b57, type: 3}
+  JumpingStats: {fileID: 4900000, guid: 8e6b4aa99d3c49043af4b6579e9ce854, type: 3}

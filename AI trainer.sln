@@ -1,0 +1,50 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio 15
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Assembly-CSharp", "Assembly-CSharp.csproj", "{40C98A88-C788-8114-C42A-C28AEABE4C9C}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Google.Play.Games", "Google.Play.Games.csproj", "{F59C0256-E7C4-3CDB-43C3-03D494474D91}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "IngameDebugConsole.Runtime", "IngameDebugConsole.Runtime.csproj", "{62C24DD3-CCA1-22DC-C4BB-10EECD934942}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Assembly-CSharp-firstpass", "Assembly-CSharp-firstpass.csproj", "{D1BF8529-6D8B-A053-AB87-518A5C8797DD}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Google.Play.Games.Editor", "Google.Play.Games.Editor.csproj", "{22BB50F6-8801-200F-9E6E-437EE9330B99}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "IngameDebugConsole.Editor", "IngameDebugConsole.Editor.csproj", "{90C2C90D-3991-E071-83CA-AD408FD4FEBD}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{40C98A88-C788-8114-C42A-C28AEABE4C9C}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{40C98A88-C788-8114-C42A-C28AEABE4C9C}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{40C98A88-C788-8114-C42A-C28AEABE4C9C}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{40C98A88-C788-8114-C42A-C28AEABE4C9C}.Release|Any CPU.Build.0 = Release|Any CPU
+		{F59C0256-E7C4-3CDB-43C3-03D494474D91}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{F59C0256-E7C4-3CDB-43C3-03D494474D91}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{F59C0256-E7C4-3CDB-43C3-03D494474D91}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{F59C0256-E7C4-3CDB-43C3-03D494474D91}.Release|Any CPU.Build.0 = Release|Any CPU
+		{62C24DD3-CCA1-22DC-C4BB-10EECD934942}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{62C24DD3-CCA1-22DC-C4BB-10EECD934942}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{62C24DD3-CCA1-22DC-C4BB-10EECD934942}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{62C24DD3-CCA1-22DC-C4BB-10EECD934942}.Release|Any CPU.Build.0 = Release|Any CPU
+		{D1BF8529-6D8B-A053-AB87-518A5C8797DD}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{D1BF8529-6D8B-A053-AB87-518A5C8797DD}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{D1BF8529-6D8B-A053-AB87-518A5C8797DD}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{D1BF8529-6D8B-A053-AB87-518A5C8797DD}.Release|Any CPU.Build.0 = Release|Any CPU
+		{22BB50F6-8801-200F-9E6E-437EE9330B99}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{22BB50F6-8801-200F-9E6E-437EE9330B99}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{22BB50F6-8801-200F-9E6E-437EE9330B99}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{22BB50F6-8801-200F-9E6E-437EE9330B99}.Release|Any CPU.Build.0 = Release|Any CPU
+		{90C2C90D-3991-E071-83CA-AD408FD4FEBD}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{90C2C90D-3991-E071-83CA-AD408FD4FEBD}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{90C2C90D-3991-E071-83CA-AD408FD4FEBD}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{90C2C90D-3991-E071-83CA-AD408FD4FEBD}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+EndGlobal

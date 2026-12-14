@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8" ?>
+
+    <Config>
+      <PopulationSize>200</PopulationSize>
+      <VisibleAgents>10</VisibleAgents>
+      <SpecieCount>10</SpecieCount>
+      <Activation>
+        <Scheme>Acyclic</Scheme>
+      </Activation>
+      <ComplexityRegulationStrategy>Relative</ComplexityRegulationStrategy>
+      <ComplexityThreshold>100</ComplexityThreshold>
+      <ConnectionWeightMutationProbability>0.988</ConnectionWeightMutationProbability>
+      <AddNodeMutationProbability>0.005</AddNodeMutationProbability>
+      <AddConnectionMutationProbability>0.05</AddConnectionMutationProbability>
+      <DeleteConnectionMutationProbability>0.004</DeleteConnectionMutationProbability>
+      <DisjointExcessGenesRecombinedProbability>0.1</DisjointExcessGenesRecombinedProbability>
+
+      
+      <Description>UwU</Description>
+
+    </Config>

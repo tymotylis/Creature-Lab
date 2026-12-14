@@ -1,0 +1,23 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ab9d3c26182ecd14ea60f0eef0c8f4b3, type: 3}
+  m_Name: A Duck
+  m_EditorClassIdentifier: 
+  Agent: {fileID: 4900000, guid: a4380b2d15522c04d992bcb9230e1dd0, type: 3}
+  WalkingBest: {fileID: 4900000, guid: dc3b7bd14bf8f1e43b5e714aeeca7dd7, type: 3}
+  WalkingFactory: {fileID: 4900000, guid: f85ec7d4b7b5f904aa6ac02d7a5442dd, type: 3}
+  WalkingPopCompressed: {fileID: 4900000, guid: d101a76deda580b4e9c04920077ea3b3, type: 3}
+  WalkingStats: {fileID: 4900000, guid: 73d230648511d0e4db745405ab7e443f, type: 3}
+  JumpingBest: {fileID: 4900000, guid: f0b6133892ec55f4b8dd8ae119b4142e, type: 3}
+  JumpingFactory: {fileID: 4900000, guid: 4919e6f4dc06cf1428c2b68ab0012be5, type: 3}
+  JumpingPopCompressed: {fileID: 4900000, guid: 47aa0eef5cbea3c40b3ab2a9649d53bc, type: 3}
+  JumpingStats: {fileID: 4900000, guid: ca9233fe878eac84fb4d9580766c2a70, type: 3}

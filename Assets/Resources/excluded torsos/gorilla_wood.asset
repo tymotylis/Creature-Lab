@@ -1,0 +1,18 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1ae4f3d6be8b33d409273f620c8beb55, type: 3}
+  m_Name: gorilla_wood
+  m_EditorClassIdentifier: 
+  Sprite: {fileID: 21300000, guid: ed7cec595c9a52a4e8a1c423e39ada4b, type: 3}
+  PrefabRig: {fileID: 8568735143928395835, guid: f32f0bfd1d213094ea32a4f30313bcc4, type: 3}
+  Tier: {fileID: 11400000, guid: 6da4a403bf47b944fb914fd0898ed74f, type: 2}
+  DefaultColor: {r: 0.3764706, g: 0.20784314, b: 0.12941177, a: 1}

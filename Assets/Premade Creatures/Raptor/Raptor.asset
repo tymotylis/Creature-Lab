@@ -1,0 +1,23 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ab9d3c26182ecd14ea60f0eef0c8f4b3, type: 3}
+  m_Name: Raptor
+  m_EditorClassIdentifier: 
+  Agent: {fileID: 4900000, guid: 5ed295de16fa36a4f9308971b713a47e, type: 3}
+  WalkingBest: {fileID: 4900000, guid: b990d2d3ddc9a3648aed0027418bef7a, type: 3}
+  WalkingFactory: {fileID: 4900000, guid: d754da8141f40434db55fa50d727932a, type: 3}
+  WalkingPopCompressed: {fileID: 4900000, guid: f4111bd18f744b946bb5dedfb2955806, type: 3}
+  WalkingStats: {fileID: 4900000, guid: e2094e753c43c0241a78de1a6fdbc09c, type: 3}
+  JumpingBest: {fileID: 4900000, guid: 580aa484ead77d241a3468ee325de825, type: 3}
+  JumpingFactory: {fileID: 4900000, guid: 9966bb96cdfd0ae44b0a1b3b58763eff, type: 3}
+  JumpingPopCompressed: {fileID: 4900000, guid: 8a5a288431f71f449aa47ae90c30494e, type: 3}
+  JumpingStats: {fileID: 4900000, guid: 859ae64526f8c2c4c9c32559a94bb6e0, type: 3}

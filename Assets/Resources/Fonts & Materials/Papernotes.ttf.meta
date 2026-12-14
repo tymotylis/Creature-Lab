@@ -1,0 +1,24 @@
+fileFormatVersion: 2
+guid: aad59443ccf41c84a8f85c2a3320a0f8
+TrueTypeFontImporter:
+  externalObjects: {}
+  serializedVersion: 4
+  fontSize: 16
+  forceTextureCase: -2
+  characterSpacing: 0
+  characterPadding: 1
+  includeFontData: 1
+  fontNames:
+  - Papernotes
+  fallbackFontReferences:
+  - {fileID: 12800000, guid: a5301f38df6c51e45b69bc77bf591906, type: 3}
+  - {fileID: 12800000, guid: f6a8b5f622820f2469482a61f0823aae, type: 3}
+  - {fileID: 12800000, guid: e59e8fb2eeea3f740aaef20272e73ad7, type: 3}
+  customCharacters: 
+  fontRenderingMode: 0
+  ascentCalculationMode: 1
+  useLegacyBoundsCalculation: 0
+  shouldRoundAdvanceValue: 1
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

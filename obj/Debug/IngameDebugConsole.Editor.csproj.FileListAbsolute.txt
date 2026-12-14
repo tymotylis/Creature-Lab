@@ -1,0 +1,2 @@
+C:\_Mafiles\Unity Game projects\AI trainer\obj\Debug\IngameDebugConsole.Editor.csprojAssemblyReference.cache
+C:\_Mafiles\Unity Game projects\AI trainer\obj\Debug\IngameDebugConsole.Editor.csproj.CoreCompileInputs.cache

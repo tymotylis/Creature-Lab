@@ -1,0 +1,21 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b799b2d46a5c23f41aa74d60c43883a2, type: 3}
+  m_Name: _Bundle 1
+  m_EditorClassIdentifier: 
+  Levels:
+  - {fileID: 11400000, guid: 06195eb583c504a42bf6e15e0a60c61a, type: 2}
+  - {fileID: 11400000, guid: c2824c32c3109164f80f9210e35ad8c5, type: 2}
+  - {fileID: 11400000, guid: 7fb961b29c48e664a85ccea04e3ea8f2, type: 2}
+  - {fileID: 11400000, guid: fc403ad2730ffde41abf27a573dc1c60, type: 2}
+  Reward: 10
+  NoSkipping: 1
